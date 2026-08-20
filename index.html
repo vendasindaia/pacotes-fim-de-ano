@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Festa de Fim de Ano · Indaiá Eventos</title>
+<meta name="description" content="Pacotes de confraternização de fim de ano para empresas — 17 casas próprias em Santa Catarina, de 40 a 500 pessoas.">
+<meta name="robots" content="noindex,nofollow,noai">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23242B33'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-style='italic' font-size='16' fill='%23B09A6E' text-anchor='middle'%3Ein%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* =================================================================
+   PACOTES DE FIM DE ANO — CORPORATIVO
+   Mesmos tokens da proposta interativa (proposta-corporativa):
+   grafite + dourado, Cormorant Garamond + Montserrat.
+   ================================================================= */
+:root{
+  --cream:#F7F8F9; --cream-2:#EFF1F3; --sand:#E3E6E9; --bege:#C9CFD6; --nude:#E8EBEE;
+  --taupe:#5A636D; --brown:#3E4750; --brown-deep:#242B33; --ink:#14181D;
+  --gold:#9A8354; --gold-soft:#B09A6E; --gold-deep:#6E5C38;
+  --line:rgba(36,43,51,.14); --line-soft:rgba(36,43,51,.09);
+  --wa:#4c8c5a; --wa-deep:#3c7449; --night:#14181D;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Montserrat',-apple-system,'Segoe UI',sans-serif;
+  --maxw:1200px; --radius:8px; --ease-lux:cubic-bezier(.16,1,.3,1);
+  --sh-1:0 1px 2px rgba(36,43,51,.05),0 4px 14px rgba(36,43,51,.07);
+  --sh-2:0 8px 18px rgba(36,43,51,.08),0 22px 50px rgba(36,43,51,.13);
+  --sh-3:0 30px 80px rgba(20,24,29,.30);
+  --linha-clara:rgba(247,248,249,.16);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-weight:400;color:var(--ink);background:var(--cream);
+ line-height:1.65;letter-spacing:.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+ padding-bottom:74px}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--bege);color:var(--brown-deep)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.escuro :focus-visible,.tierbar :focus-visible{outline-color:var(--gold-soft)}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,5vw,56px)}
+
+/* ── capa ─────────────────────────────────────────────────────── */
+.capa{background:var(--brown-deep);color:var(--cream);padding:clamp(52px,9vw,104px) 0 clamp(44px,7vw,80px);position:relative;overflow:hidden}
+.capa::after{content:'';position:absolute;inset:0;
+ background:radial-gradient(1100px 420px at 78% -8%,rgba(176,154,110,.20),transparent 62%);pointer-events:none}
+.capa__cont{position:relative;z-index:1}
+.selo{font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:var(--gold-soft);font-weight:500}
+.capa h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6.4vw,70px);line-height:1.05;
+ margin:14px 0 16px;letter-spacing:-.015em}
+.capa h1 em{font-style:italic;color:var(--gold-soft)}
+.capa p{max-width:60ch;color:rgba(247,248,249,.80);font-size:clamp(15px,1.7vw,17.5px);margin:0 0 26px}
+.capa__nums{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,60px);margin-top:34px;
+ padding-top:26px;border-top:1px solid var(--linha-clara)}
+.capa__num b{display:block;font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:600;line-height:1;color:var(--gold-soft)}
+.capa__num span{font-size:12.5px;color:rgba(247,248,249,.62);letter-spacing:.02em}
+
+/* ── seções ───────────────────────────────────────────────────── */
+section{padding:clamp(48px,7vw,86px) 0}
+.tit{font-family:var(--serif);font-size:clamp(27px,3.9vw,40px);font-weight:600;letter-spacing:-.01em;margin:0 0 10px}
+.sub{color:var(--taupe);max-width:68ch;margin:0 0 34px;font-size:15.5px}
+
+/* ── simulador ────────────────────────────────────────────────── */
+.sim{background:var(--cream-2);border:1px solid var(--line-soft);border-radius:var(--radius);
+ padding:clamp(20px,3vw,30px);margin-bottom:38px;box-shadow:var(--sh-1)}
+.sim__top{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.sim__lb{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);font-weight:500}
+.stepper{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);
+ border-radius:999px;padding:5px}
+.stepper button{width:40px;height:40px;border:0;background:transparent;border-radius:50%;
+ font-size:20px;color:var(--brown);line-height:1;transition:background .18s}
+.stepper button:hover{background:var(--sand)}
+.stepper input{width:88px;border:0;text-align:center;font-family:var(--serif);font-size:30px;
+ font-weight:600;color:var(--ink);background:transparent;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.sim__nota{font-size:13.5px;color:var(--taupe);margin-top:14px}
+.sim__nota b{color:var(--gold-deep)}
+
+/* ── cards ────────────────────────────────────────────────────── */
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px;align-items:start}
+.card{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;
+ box-shadow:var(--sh-1);display:flex;flex-direction:column;transition:box-shadow .3s var(--ease-lux),transform .3s var(--ease-lux)}
+.card:hover{box-shadow:var(--sh-2);transform:translateY(-3px)}
+.card--destaque{border-color:var(--gold-soft);box-shadow:var(--sh-2)}
+.card__foto{aspect-ratio:16/10;background:var(--sand);position:relative;overflow:hidden}
+.card__foto img{width:100%;height:100%;object-fit:cover}
+.card__fx{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,24,29,.42) 0%,rgba(20,24,29,0) 46%)}
+.card__letra{position:absolute;top:14px;left:16px;font-size:10.5px;letter-spacing:.24em;
+ text-transform:uppercase;color:rgba(247,248,249,.92);font-weight:500}
+.fita{position:absolute;top:12px;right:14px;background:var(--gold);color:#fff;font-size:10.5px;
+ letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:999px;font-weight:500}
+.card__corpo{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card__nome{font-family:var(--serif);font-size:29px;font-weight:600;line-height:1.1;margin:0 0 3px}
+.card__cham{color:var(--taupe);font-size:14px;margin:0 0 16px;min-height:42px}
+.card__preco{padding:15px 0 14px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);margin-bottom:16px}
+.card__pp{font-family:var(--serif);font-size:42px;font-weight:600;line-height:1;letter-spacing:-.02em}
+.card__pp small{font-family:var(--sans);font-size:13px;font-weight:400;color:var(--taupe);letter-spacing:0}
+.card__tot{font-size:13.5px;color:var(--taupe);margin-top:7px}
+.card__tot b{color:var(--ink);font-weight:500}
+.card__econ{font-size:12.5px;color:var(--gold-deep);margin-top:3px}
+.card__lista{list-style:none;padding:0;margin:0 0 16px;flex:1}
+.card__lista li{position:relative;padding-left:22px;margin-bottom:7px;font-size:14px;color:var(--brown)}
+.card__lista li::before{content:'';position:absolute;left:2px;top:8px;width:7px;height:7px;
+ border-radius:50%;background:var(--gold-soft)}
+.card__lista li b{color:var(--ink);font-weight:500}
+.card__min{font-size:12px;color:var(--taupe);letter-spacing:.02em;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;
+ padding:13px 18px;border-radius:999px;border:1px solid var(--brown-deep);background:var(--brown-deep);
+ color:var(--cream);font-size:14px;font-weight:500;letter-spacing:.02em;transition:all .22s var(--ease-lux)}
+.btn:hover{background:var(--ink);transform:translateY(-1px)}
+.btn--wa{background:var(--wa);border-color:var(--wa)}
+.btn--wa:hover{background:var(--wa-deep)}
+
+/* ── incluído em todos / faixa escura ─────────────────────────── */
+.escuro{background:var(--brown-deep);color:var(--cream)}
+.escuro .tit{color:var(--cream)}
+.escuro .sub{color:rgba(247,248,249,.72)}
+.todos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.todos div{border-top:1px solid var(--linha-clara);padding-top:15px}
+.todos b{display:block;font-family:var(--serif);font-size:19px;font-weight:600;color:var(--gold-soft);margin-bottom:5px}
+.todos span{font-size:13.5px;color:rgba(247,248,249,.72)}
+
+/* ── galeria ──────────────────────────────────────────────────── */
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.gal figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--sh-1);background:var(--sand)}
+.gal img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s var(--ease-lux)}
+.gal figure:hover img{transform:scale(1.03)}
+.gal figcaption{font-size:12.5px;color:var(--taupe);padding:9px 12px 12px;background:#fff}
+
+/* ── casas ────────────────────────────────────────────────────── */
+.casas{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2px;
+ background:var(--line-soft);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.casa{background:#fff;padding:15px 17px}
+.casa b{display:block;font-size:14.5px;font-weight:500}
+.casa span{font-size:12.5px;color:var(--taupe)}
+
+/* ── tierbar ──────────────────────────────────────────────────── */
+.tierbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(36,43,51,.97);
+ backdrop-filter:blur(9px);color:var(--cream);border-top:1px solid var(--linha-clara)}
+.tierbar__in{display:flex;align-items:center;justify-content:space-between;gap:16px;
+ padding:11px clamp(20px,5vw,56px);max-width:var(--maxw);margin-inline:auto}
+.tierbar__t{font-size:12.5px;color:rgba(247,248,249,.70)}
+.tierbar__t b{display:block;font-family:var(--serif);font-size:20px;font-weight:600;color:var(--cream)}
+.tierbar .btn{width:auto;background:var(--wa);border-color:var(--wa);padding:11px 20px}
+.tierbar .btn:hover{background:var(--wa-deep)}
+.rodape{padding:34px 0 44px;color:var(--taupe);font-size:12.5px;border-top:1px solid var(--line-soft)}
+@media(max-width:560px){
+  .tierbar__t b{font-size:17px}
+  .card__cham{min-height:0}
+}
+</style>
+</head>
+<body>
+
+<header class="capa">
+  <div class="wrap capa__cont">
+    <div class="selo">Indaiá Eventos · Temporada 2026</div>
+    <h1>A festa de fim de ano<br>da sua empresa, <em>resolvida</em>.</h1>
+    <p>Espaço, jantar, bebida e equipe num contrato só — e uma nota fiscal só.
+       Três formatos prontos, para grupos de 40 a 500 pessoas, em 17 casas próprias de
+       Florianópolis a Blumenau.</p>
+    <a class="btn btn--wa" style="width:auto;padding:14px 26px" href="#pacotes">Ver os pacotes</a>
+    <div class="capa__nums">
+      <div class="capa__num"><b>17</b><span>casas próprias</span></div>
+      <div class="capa__num"><b>6</b><span>cidades em SC</span></div>
+      <div class="capa__num"><b>40 a 500</b><span>pessoas por evento</span></div>
+      <div class="capa__num"><b>46</b><span>confraternizações em 2025</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="pacotes">
+  <div class="wrap">
+    <h2 class="tit">Escolha o formato</h2>
+    <p class="sub">Todos incluem espaço, alimentação, bebida, mesa posta e equipe.
+      O valor por pessoa cai conforme o grupo cresce — mexa no número abaixo para ver o seu.</p>
+
+    <div class="sim">
+      <div class="sim__top">
+        <div>
+          <div class="sim__lb">Quantas pessoas</div>
+          <div class="stepper">
+            <button type="button" id="menos" aria-label="Diminuir">−</button>
+            <input type="number" id="pax" value="100" min="40" max="500" step="10" aria-label="Número de pessoas">
+            <button type="button" id="mais" aria-label="Aumentar">+</button>
+          </div>
+        </div>
+        <p class="sim__nota" style="margin:0;max-width:46ch">
+          A partir de <b>150 pessoas</b> o valor por pessoa chega ao mínimo de cada pacote.
+          Abaixo de 40, montamos sob medida.
+        </p>
+      </div>
+    </div>
+
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<section class="escuro">
+  <div class="wrap">
+    <h2 class="tit">Em todos os pacotes</h2>
+    <p class="sub">O que não muda, independentemente do formato escolhido.</p>
+    <div class="todos">
+      <div><b>Um contrato só</b><span>Espaço, comida, bebida e equipe no mesmo contrato e na mesma nota fiscal.</span></div>
+      <div><b>Equipe completa</b><span>Garçom, copa e recepção dimensionados para o número de convidados.</span></div>
+      <div><b>Mesa posta</b><span>Cadeira de madeira, toalha e sousplat — a mesa entregue montada.</span></div>
+      <div><b>Estacionamento</b><span>Próprio, em todas as casas.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="tit">As casas</h2>
+    <p class="sub">Escolha pela cidade e pelo tamanho do grupo. A disponibilidade de novembro e
+      dezembro é confirmada na hora da reserva.</p>
+    <div class="casas" id="casas"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="tit">Como fica</h2>
+    <p class="sub">Eventos corporativos e montagens reais nas nossas casas.</p>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    Indaiá Eventos · Florianópolis · Balneário Camboriú · Itapema · Joinville · Blumenau · Nova Veneza<br>
+    Valores por pessoa, válidos para eventos realizados em novembro e dezembro de 2026.
+    Sujeitos a disponibilidade de data e espaço. <span id="ver"></span>
+  </div>
+</footer>
+
+<div class="tierbar">
+  <div class="tierbar__in">
+    <div class="tierbar__t">Seu evento <b id="resumo">—</b></div>
+    <a class="btn btn--wa" id="wa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   Preços: cada pacote tem faixas por tamanho de grupo. O valor
+   por pessoa cai porque a locação e a estrutura diluem — comida
+   e bebida não diluem, então a queda tem piso.
+   ============================================================ */
+const VERSAO = 'v26.08-1';
+const WHATS = '554797634124';               // Corporativo Oficial
+const MID = 'https://wnhdvlavbtljjyzevocz.supabase.co/storage/v1/object/public/midias/chat/full/';
+
+const PACOTES = [
+  {
+    letra:'Pacote A', nome:'Encontro', min:40,
+    cham:'Confraternização com jantar e cerveja, sem estrutura de festa.',
+    foto:`${MID}chat-0208.jpg`,
+    faixas:[[40,299],[60,279],[100,265],[150,250]],
+    itens:[
+      '<b>Buffet Executivo Superior</b> — servido em buffet',
+      '<b>Open Bar 1</b> — cerveja, refrigerante, água e suco',
+      'Welcome drink na recepção',
+      'Mesa de frios de entrada',
+      'Som ambiente e microfone',
+      'Locação por 5 horas'
+    ]
+  },
+  {
+    letra:'Pacote B', nome:'Confraternização', min:80, destaque:true,
+    cham:'A festa completa, com palco e audiovisual inclusos.',
+    foto:`${MID}chat-1101.jpg`,
+    faixas:[[80,419],[100,399],[150,369]],
+    itens:[
+      '<b>Menu Superior II</b> — menu ampliado, com entrada quente',
+      '<b>Open Bar 2</b> — cerveja, caipirinha e espumante',
+      '<b>Palco e audiovisual</b> — som, microfone e projeção',
+      'Equipe de recepção',
+      'Locação por 6 horas'
+    ]
+  },
+  {
+    letra:'Pacote C', nome:'Celebração', min:150,
+    cham:'Painel de LED, DJ e menu premium — a festa que fica na memória.',
+    foto:`${MID}chat-0192.jpg`,
+    faixas:[[150,539],[200,499],[300,449]],
+    itens:[
+      '<b>Menu Premium</b> — cardápio superior',
+      '<b>Open Bar 3</b> — inclui destilados nacionais',
+      '<b>Painel de LED</b> e iluminação cênica',
+      '<b>DJ</b> durante toda a festa',
+      'Mesas bistrô para o coquetel',
+      'Locação por 8 horas'
+    ]
+  }
+];
+
+const CASAS = [
+  ['Mirante da Lagoa','Florianópolis · até 300'],
+  ['Canto da Lagoa','Florianópolis · até 250'],
+  ['Mediterrâneo 242','Florianópolis · até 200'],
+  ['Solar 915','Florianópolis · até 180'],
+  ['Matte 261','Balneário Camboriú · até 200'],
+  ['Salão de Eventos','Itapema · até 500'],
+  ['Lounge','Itapema · até 250'],
+  ['Esp. Panorâmico','Itapema · até 200'],
+  ['Mezanino','Itapema · até 200'],
+  ['Esp. Joinville','Joinville · até 500'],
+  ['Esp. Villa','Joinville · até 250'],
+  ['Castelo Blumenau','Blumenau · até 300'],
+  ['Esp. Cristal','Blumenau · até 150'],
+  ['Salão Nova Veneza','Nova Veneza · até 400']
+];
+
+const GALERIA = [
+  [`${MID}chat-1101.jpg`,'Evento corporativo · Salão de Eventos, Itapema'],
+  [`${MID}chat-1100.jpg`,'Confraternização de empresa · Itapema'],
+  [`${MID}chat-0202.jpg`,'Deck da figueira, anexo ao salão'],
+  [`${MID}chat-0192.jpg`,'A pista montada para a festa']
+];
+
+const brl = n => n.toLocaleString('pt-BR',{maximumFractionDigits:0});
+
+/* Preço por pessoa na faixa: usa o valor da maior faixa que o grupo alcança.
+   Abaixo do mínimo do pacote, devolve null (o card mostra "sob consulta"). */
+function precoPara(pac, pax){
+  if (pax < pac.min) return null;
+  let p = pac.faixas[0][1];
+  for (const [minPax, valor] of pac.faixas) if (pax >= minPax) p = valor;
+  return p;
+}
+
+function pintar(){
+  const pax = Math.max(1, parseInt(document.getElementById('pax').value || 0, 10));
+  document.getElementById('grade').innerHTML = PACOTES.map(pac=>{
+    const pp = precoPara(pac, pax);
+    const disp = pp !== null;
+    return `<article class="card${pac.destaque?' card--destaque':''}">
+      <div class="card__foto">
+        <img src="${pac.foto}" alt="${pac.nome}" loading="lazy">
+        <div class="card__fx"></div>
+        <div class="card__letra">${pac.letra}</div>
+        ${pac.destaque?'<div class="fita">Mais escolhido</div>':''}
+      </div>
+      <div class="card__corpo">
+        <h3 class="card__nome">${pac.nome}</h3>
+        <p class="card__cham">${pac.cham}</p>
+        <div class="card__preco">
+          ${disp
+            ? `<div class="card__pp">R$ ${pp}<small> por pessoa</small></div>
+               <div class="card__tot">${pax} pessoas · <b>R$ ${brl(pp*pax)}</b></div>
+               <div class="card__econ">valor final, sem taxa de serviço extra</div>`
+            : `<div class="card__pp" style="font-size:26px">Sob consulta</div>
+               <div class="card__tot">a partir de ${pac.min} pessoas</div>`}
+        </div>
+        <ul class="card__lista">${pac.itens.map(i=>`<li>${i}</li>`).join('')}</ul>
+        <div class="card__min">Mínimo de ${pac.min} pessoas</div>
+        <a class="btn" href="#" data-pac="${pac.nome}">Quero este</a>
+      </div>
+    </article>`;
+  }).join('');
+
+  const menor = PACOTES.map(p=>precoPara(p,pax)).filter(v=>v!==null).sort((a,b)=>a-b)[0];
+  document.getElementById('resumo').textContent =
+    menor ? `${pax} pessoas · a partir de R$ ${brl(menor*pax)}` : `${pax} pessoas · sob consulta`;
+
+  const txt = `Olá! Vi os pacotes de fim de ano no site. Somos cerca de ${pax} pessoas — pode me passar as datas livres e os valores?`;
+  document.getElementById('wa').href = `https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`;
+}
+
+document.getElementById('casas').innerHTML =
+  CASAS.map(([n,d])=>`<div class="casa"><b>${n}</b><span>${d}</span></div>`).join('');
+document.getElementById('gal').innerHTML =
+  GALERIA.map(([u,c])=>`<figure><img src="${u}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+document.getElementById('ver').textContent = VERSAO;
+
+document.getElementById('pax').addEventListener('input', pintar);
+document.getElementById('menos').addEventListener('click', ()=>{
+  const el = document.getElementById('pax');
+  el.value = Math.max(10, (parseInt(el.value,10)||0) - 10); pintar();
+});
+document.getElementById('mais').addEventListener('click', ()=>{
+  const el = document.getElementById('pax');
+  el.value = Math.min(500, (parseInt(el.value,10)||0) + 10); pintar();
+});
+document.getElementById('grade').addEventListener('click', e=>{
+  const a = e.target.closest('a[data-pac]');
+  if(!a) return;
+  e.preventDefault();
+  const pax = document.getElementById('pax').value;
+  const txt = `Olá! Tenho interesse no pacote ${a.dataset.pac} para a festa de fim de ano da empresa. Somos cerca de ${pax} pessoas. Pode me passar as datas livres?`;
+  window.open(`https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`,'_blank','noopener');
+});
+
+pintar();
+</script>
+</body>
+</html>
