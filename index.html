@@ -79,6 +79,12 @@ section{padding:clamp(48px,7vw,86px) 0}
 .stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .sim__nota{font-size:13.5px;color:var(--taupe);margin-top:14px}
 .sim__nota b{color:var(--gold-deep)}
+.alt{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;gap:3px}
+.alt__b{border:0;background:transparent;border-radius:999px;padding:10px 22px;font-size:14px;
+ color:var(--taupe);letter-spacing:.02em;transition:all .2s var(--ease-lux)}
+.alt__b.on{background:var(--brown-deep);color:var(--cream);font-weight:500}
+.alt__b:not(.on):hover{background:var(--sand);color:var(--brown)}
+.card__aviso{font-size:12px;color:var(--gold-deep);margin-top:5px}
 
 /* ── cards ────────────────────────────────────────────────────── */
 .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px;align-items:start}
@@ -189,9 +195,16 @@ section{padding:clamp(48px,7vw,86px) 0}
             <button type="button" id="mais" aria-label="Aumentar">+</button>
           </div>
         </div>
-        <p class="sim__nota" style="margin:0;max-width:46ch">
-          A partir de <b>150 pessoas</b> o valor por pessoa chega ao mínimo de cada pacote.
-          Abaixo de 40, montamos sob medida.
+        <div>
+          <div class="sim__lb">Formato do serviço</div>
+          <div class="alt" role="group" aria-label="Formato do serviço">
+            <button type="button" class="alt__b on" data-fmt="jantar" aria-pressed="true">Jantar</button>
+            <button type="button" class="alt__b" data-fmt="coquetel" aria-pressed="false">Coquetel</button>
+          </div>
+        </div>
+        <p class="sim__nota" style="margin:0;max-width:34ch">
+          O valor por pessoa <b>cai conforme o grupo cresce</b> — a locação e a estrutura
+          se diluem entre mais convidados.
         </p>
       </div>
     </div>
@@ -251,51 +264,74 @@ section{padding:clamp(48px,7vw,86px) 0}
    por pessoa cai porque a locação e a estrutura diluem — comida
    e bebida não diluem, então a queda tem piso.
    ============================================================ */
-const VERSAO = 'v26.08-1';
+const VERSAO = 'v26.08-2';
 const WHATS = '554797634124';               // Corporativo Oficial
 const MID = 'https://wnhdvlavbtljjyzevocz.supabase.co/storage/v1/object/public/midias/chat/full/';
 
 const PACOTES = [
   {
-    letra:'Pacote A', nome:'Encontro', min:40,
-    cham:'Confraternização com jantar e cerveja, sem estrutura de festa.',
+    letra:'Pacote A', nome:'Encontro', min:25,
+    cham:'Confraternização com comida farta e cerveja, sem estrutura de festa.',
     foto:`${MID}chat-0208.jpg`,
-    faixas:[[40,299],[60,279],[100,265],[150,250]],
-    itens:[
-      '<b>Buffet Executivo Superior</b> — servido em buffet',
-      '<b>Open Bar 1</b> — cerveja, refrigerante, água e suco',
-      'Welcome drink na recepção',
-      'Mesa de frios de entrada',
-      'Som ambiente e microfone',
-      'Locação por 5 horas'
-    ]
+    jantar:{
+      faixas:[[25,349],[40,299],[60,279],[100,265],[150,250]],
+      itens:['<b>Buffet Executivo Superior</b> — servido em buffet',
+             '<b>Open Bar 1</b> — cerveja, refrigerante, água e suco',
+             'Welcome drink na recepção',
+             'Mesa de frios de entrada',
+             'Mesa posta: cadeira, toalha e sousplat',
+             'Som ambiente e microfone · locação por 5h']
+    },
+    coquetel:{
+      faixas:[[25,359],[40,309],[60,289],[100,275],[150,260]],
+      itens:['<b>Coquetel Pacote 1</b> — canapés e finger foods circulantes',
+             '<b>Open Bar 1</b> — cerveja, refrigerante, água e suco',
+             'Welcome drink na recepção',
+             'Mesas bistrô distribuídas pelo salão',
+             'Som ambiente e microfone · locação por 5h']
+    }
   },
   {
-    letra:'Pacote B', nome:'Confraternização', min:80, destaque:true,
+    letra:'Pacote B', nome:'Confraternização', min:40, destaque:true,
     cham:'A festa completa, com palco e audiovisual inclusos.',
     foto:`${MID}chat-1101.jpg`,
-    faixas:[[80,419],[100,399],[150,369]],
-    itens:[
-      '<b>Menu Superior II</b> — menu ampliado, com entrada quente',
-      '<b>Open Bar 2</b> — cerveja, caipirinha e espumante',
-      '<b>Palco e audiovisual</b> — som, microfone e projeção',
-      'Equipe de recepção',
-      'Locação por 6 horas'
-    ]
+    jantar:{
+      faixas:[[40,499],[60,439],[80,419],[100,399],[150,369]],
+      itens:['<b>Menu Superior II</b> — menu ampliado, com entrada quente',
+             '<b>Open Bar 2</b> — cerveja, caipirinha e espumante',
+             '<b>Palco e audiovisual</b> — som, microfone e projeção',
+             'Mesa posta completa',
+             'Equipe de recepção · locação por 6h']
+    },
+    coquetel:{
+      faixas:[[40,469],[60,399],[80,379],[100,359],[150,329]],
+      itens:['<b>Coquetel Pacote 2</b> — cardápio ampliado, circulante',
+             '<b>Open Bar 2</b> — cerveja, caipirinha e espumante',
+             '<b>Palco e audiovisual</b> — som, microfone e projeção',
+             'Mesas bistrô e lounges',
+             'Equipe de recepção · locação por 6h']
+    }
   },
   {
-    letra:'Pacote C', nome:'Celebração', min:150,
-    cham:'Painel de LED, DJ e menu premium — a festa que fica na memória.',
+    letra:'Pacote C', nome:'Celebração', min:80,
+    cham:'Painel de LED, DJ e cardápio premium — a festa que fica na memória.',
     foto:`${MID}chat-0192.jpg`,
-    faixas:[[150,539],[200,499],[300,449]],
-    itens:[
-      '<b>Menu Premium</b> — cardápio superior',
-      '<b>Open Bar 3</b> — inclui destilados nacionais',
-      '<b>Painel de LED</b> e iluminação cênica',
-      '<b>DJ</b> durante toda a festa',
-      'Mesas bistrô para o coquetel',
-      'Locação por 8 horas'
-    ]
+    jantar:{
+      faixas:[[80,679],[100,599],[150,539],[200,499],[300,449]],
+      itens:['<b>Menu Premium</b> — cardápio superior',
+             '<b>Open Bar 3</b> — inclui destilados nacionais',
+             '<b>Painel de LED</b> e iluminação cênica',
+             '<b>DJ</b> durante toda a festa',
+             'Mesa posta e mesas bistrô · locação por 8h']
+    },
+    coquetel:{
+      faixas:[[80,659],[100,589],[150,499],[200,459],[300,409]],
+      itens:['<b>Coquetel Pacote 3</b> — cardápio premium, circulante',
+             '<b>Open Bar 3</b> — inclui destilados nacionais',
+             '<b>Painel de LED</b> e iluminação cênica',
+             '<b>DJ</b> durante toda a festa',
+             'Mesas bistrô e lounges · locação por 8h']
+    }
   }
 ];
 
@@ -325,20 +361,22 @@ const GALERIA = [
 
 const brl = n => n.toLocaleString('pt-BR',{maximumFractionDigits:0});
 
-/* Preço por pessoa na faixa: usa o valor da maior faixa que o grupo alcança.
-   Abaixo do mínimo do pacote, devolve null (o card mostra "sob consulta"). */
+/* Preço por pessoa. Nunca devolve vazio: abaixo do mínimo do pacote,
+   calcula no mínimo e devolve o aviso — preço escondido não vende. */
+let FORMATO = 'jantar';
+
 function precoPara(pac, pax){
-  if (pax < pac.min) return null;
-  let p = pac.faixas[0][1];
-  for (const [minPax, valor] of pac.faixas) if (pax >= minPax) p = valor;
-  return p;
+  const comp = pac[FORMATO];
+  const efetivo = Math.max(pax, pac.min);
+  let p = comp.faixas[0][1];
+  for (const [minPax, valor] of comp.faixas) if (efetivo >= minPax) p = valor;
+  return { pp:p, pax:efetivo, ajustado: pax < pac.min, itens: comp.itens };
 }
 
 function pintar(){
   const pax = Math.max(1, parseInt(document.getElementById('pax').value || 0, 10));
   document.getElementById('grade').innerHTML = PACOTES.map(pac=>{
-    const pp = precoPara(pac, pax);
-    const disp = pp !== null;
+    const r = precoPara(pac, pax);
     return `<article class="card${pac.destaque?' card--destaque':''}">
       <div class="card__foto">
         <img src="${pac.foto}" alt="${pac.nome}" loading="lazy">
@@ -350,27 +388,36 @@ function pintar(){
         <h3 class="card__nome">${pac.nome}</h3>
         <p class="card__cham">${pac.cham}</p>
         <div class="card__preco">
-          ${disp
-            ? `<div class="card__pp">R$ ${pp}<small> por pessoa</small></div>
-               <div class="card__tot">${pax} pessoas · <b>R$ ${brl(pp*pax)}</b></div>
-               <div class="card__econ">valor final, sem taxa de serviço extra</div>`
-            : `<div class="card__pp" style="font-size:26px">Sob consulta</div>
-               <div class="card__tot">a partir de ${pac.min} pessoas</div>`}
+          <div class="card__pp">R$ ${r.pp}<small> por pessoa</small></div>
+          <div class="card__tot">${r.pax} pessoas · <b>R$ ${brl(r.pp*r.pax)}</b></div>
+          ${r.ajustado
+            ? `<div class="card__aviso">Valor calculado no mínimo de ${pac.min} pessoas</div>`
+            : `<div class="card__econ">valor final, sem taxa de serviço extra</div>`}
         </div>
-        <ul class="card__lista">${pac.itens.map(i=>`<li>${i}</li>`).join('')}</ul>
-        <div class="card__min">Mínimo de ${pac.min} pessoas</div>
+        <ul class="card__lista">${r.itens.map(i=>`<li>${i}</li>`).join('')}</ul>
+        <div class="card__min">Mínimo de ${pac.min} pessoas · formato ${FORMATO}</div>
         <a class="btn" href="#" data-pac="${pac.nome}">Quero este</a>
       </div>
     </article>`;
   }).join('');
 
-  const menor = PACOTES.map(p=>precoPara(p,pax)).filter(v=>v!==null).sort((a,b)=>a-b)[0];
+  const menor = Math.min(...PACOTES.map(p=>{const r=precoPara(p,pax); return r.pp*r.pax;}));
   document.getElementById('resumo').textContent =
-    menor ? `${pax} pessoas · a partir de R$ ${brl(menor*pax)}` : `${pax} pessoas · sob consulta`;
+    `${pax} pessoas · ${FORMATO} · a partir de R$ ${brl(menor)}`;
 
-  const txt = `Olá! Vi os pacotes de fim de ano no site. Somos cerca de ${pax} pessoas — pode me passar as datas livres e os valores?`;
+  const txt = `Olá! Vi os pacotes de fim de ano no site. Somos cerca de ${pax} pessoas e pensamos em ${FORMATO} — pode me passar as datas livres e os valores?`;
   document.getElementById('wa').href = `https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`;
 }
+
+document.querySelectorAll('.alt__b').forEach(b=>b.addEventListener('click',()=>{
+  FORMATO = b.dataset.fmt;
+  document.querySelectorAll('.alt__b').forEach(x=>{
+    const on = x === b;
+    x.classList.toggle('on', on);
+    x.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  pintar();
+}));
 
 document.getElementById('casas').innerHTML =
   CASAS.map(([n,d])=>`<div class="casa"><b>${n}</b><span>${d}</span></div>`).join('');
@@ -392,7 +439,7 @@ document.getElementById('grade').addEventListener('click', e=>{
   if(!a) return;
   e.preventDefault();
   const pax = document.getElementById('pax').value;
-  const txt = `Olá! Tenho interesse no pacote ${a.dataset.pac} para a festa de fim de ano da empresa. Somos cerca de ${pax} pessoas. Pode me passar as datas livres?`;
+  const txt = `Olá! Tenho interesse no pacote ${a.dataset.pac} (${FORMATO}) para a festa de fim de ano da empresa. Somos cerca de ${pax} pessoas. Pode me passar as datas livres?`;
   window.open(`https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`,'_blank','noopener');
 });
 
