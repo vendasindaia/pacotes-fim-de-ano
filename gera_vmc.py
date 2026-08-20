@@ -8,35 +8,48 @@ SAIDA = r"c:\Users\usuário\Desktop\Projetos\pacotes-fim-de-ano"
 SIMS = [
     {
         "id": "A", "nome": "A — Encontro", "cor": "#3F7A46", "pax": 100, "preco": 265,
-        "sugerido": 209, "espaco": "Esp. Panorâmico · Itapema", "loc": 4000,
+        "sugerido": 289, "espaco": "Esp. Panorâmico · Itapema", "loc": 4000,
         "pp": [("Buffet Executivo Superior", 69.90, 62.91),
                ("Open bar 1 (cerveja, refri, água, suco)", 75.90, 68.31),
                ("Cadeira de madeira", 15.00, 10.00),
                ("Sousplat", 10.00, 7.00)],
-        "fx": [], "bistro": 0,
+        "fx": [("Assessoria e cerimonial — Essencial", 7000.00, 3999.80),
+               ("Estacionamento", 500.00, 500.00),
+               ("Segurança", 500.00, 500.00),
+               ("Recepcionista", 500.00, 300.00)], "bistro": 0,
     },
     {
         "id": "B", "nome": "B — Confraternização", "cor": "#1f5fa9", "pax": 100, "preco": 399,
-        "sugerido": 369, "espaco": "Lounge · Itapema", "loc": 4000,
-        "alt": {"tab": 37935.0, "vmc": 33637.0,
+        "sugerido": 459, "espaco": "Lounge · Itapema", "loc": 4000,
+        "alt": {"tab": 47135.0, "vmc": 39637.0,
                 "nota": "com Buffet Premium no lugar do Menu Superior II 2026"},
         "pp": [("Menu Superior II 2026", 189.90, 189.90),
                ("Open bar 2 (+ caipirinha e espumante)", 89.90, 80.91),
                ("Cadeira de madeira", 15.00, 10.00),
                ("Sousplat", 10.00, 7.00)],
-        "fx": [("Palco", 2000.00, 2000.00),
-               ("Pacote audiovisual — 5 horas", 4000.00, 3000.00)], "bistro": 0,
+        "fx": [("Assessoria e cerimonial — Essencial", 7000.00, 3999.80),
+               ("Palco", 2000.00, 2000.00),
+               ("Pacote audiovisual — 5 horas", 4000.00, 3000.00),
+               ("Estacionamento", 500.00, 500.00),
+               ("Segurança", 500.00, 500.00),
+               ("Recepcionista", 500.00, 300.00),
+               ("Taxa de bartender", 700.00, 700.00)], "bistro": 0,
     },
     {
         "id": "C", "nome": "C — Celebração", "cor": "#7a3fa9", "pax": 200, "preco": 499,
-        "sugerido": 499, "espaco": "Salão de Eventos · Itapema", "loc": 6500,
+        "sugerido": 559, "espaco": "Salão de Eventos · Itapema", "loc": 6500,
         "pp": [("Menu Premium 2026", 199.90, 199.90),
                ("Open bar 3 (+ destilados nacionais)", 119.90, 107.91),
                ("Cadeira de madeira", 15.00, 10.00),
                ("Sousplat", 10.00, 7.00)],
-        "fx": [("Palco", 2000.00, 2000.00),
+        "fx": [("Assessoria e cerimonial — Essencial", 7000.00, 3999.80),
+               ("Palco", 2000.00, 2000.00),
                ("Pacote audiovisual — LED", 10000.00, 6000.00),
-               ("DJ Essencial", 13000.00, 8999.90)], "bistro": 10,
+               ("DJ Essencial", 13000.00, 8999.90),
+               ("Estacionamento + Valet (sem cobrança por carro)", 2000.00, 2000.00),
+               ("Segurança (2 postos)", 1000.00, 1000.00),
+               ("Recepcionista", 500.00, 300.00),
+               ("Taxa de bartender", 700.00, 700.00)], "bistro": 10,
     },
 ]
 
@@ -228,7 +241,7 @@ custaria montado item a item — se ficar negativa, o pacote está mais caro que
 <tbody>{linhas_res}</tbody></table>
 </div>
 
-<div class="nota"><b>1. O Pacote A não sustenta R$ 265 depois de enxugar.</b>
+<div class="nota"><b>1. Com a estrutura completa, o Pacote A sustenta R$ 289.</b>
 Tirando o welcome drink e a mesa de frios, a soma avulsa caiu para R$ 21.535 (R$ 215 por pessoa).
 Vender a R$ 265 deixa o pacote 23% mais caro que montar item a item — e é o tipo de coisa que o
 cliente descobre quando pede o orçamento detalhado. A R$ 209 ele fica 3% abaixo do avulso e ainda
