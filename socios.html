@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pacotes de fim de ano — análise para decisão</title><meta name="robots" content="noindex,nofollow,noai"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F7F8F9; --cream-2:#EFF1F3; --sand:#E3E6E9;
+  --taupe:#5A636D; --brown:#3E4750; --brown-deep:#242B33; --ink:#14181D;
+  --gold:#9A8354; --gold-soft:#B09A6E; --gold-deep:#6E5C38;
+  --line:rgba(36,43,51,.14); --line-soft:rgba(36,43,51,.09);
+  --alerta:#A33B32; --bom:#3F7A46; --aviso:#8A6018;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Montserrat',-apple-system,'Segoe UI',sans-serif;
+  --maxw:1040px; --radius:8px;
+  --sh-1:0 1px 2px rgba(36,43,51,.05),0 4px 14px rgba(36,43,51,.07);
+  --linha-clara:rgba(247,248,249,.16);
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:400;
+ line-height:1.66;letter-spacing:.005em;-webkit-font-smoothing:antialiased;padding:0 0 50px}
+.env{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,5vw,48px)}
+.capa{background:var(--brown-deep);color:var(--cream);padding:clamp(42px,7vw,72px) 0 clamp(32px,5vw,52px);
+ position:relative;overflow:hidden;margin-bottom:32px}
+.capa::after{content:'';position:absolute;inset:0;
+ background:radial-gradient(900px 360px at 82% -10%,rgba(176,154,110,.18),transparent 62%)}
+.capa .env{position:relative;z-index:1}
+.selo{font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:var(--gold-soft);font-weight:500}
+h1{font-family:var(--serif);font-size:clamp(31px,5vw,50px);font-weight:600;line-height:1.06;
+ margin:12px 0 10px;letter-spacing:-.015em}
+h1 em{font-style:italic;color:var(--gold-soft)}
+.cab{color:rgba(247,248,249,.74);font-size:15px;margin:0;max-width:62ch}
+h2{font-family:var(--serif);font-size:clamp(22px,3.2vw,30px);font-weight:600;letter-spacing:-.01em;
+ margin:42px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line-soft);
+ text-transform:none;color:var(--ink)}
+p{margin:0 0 14px}
+.resposta{background:#fff;border-left:3px solid var(--gold);padding:19px 22px;margin-bottom:24px;
+ box-shadow:var(--sh-1);border-radius:0 var(--radius) var(--radius) 0}
+.resposta b{font-family:var(--serif);font-size:19px;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+.tile{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--sh-1)}
+.tile b{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1;color:var(--gold-deep)}
+.tile span{color:var(--taupe);font-size:12.5px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:12px 0 14px;background:#fff;
+ border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+th{text-align:left;padding:10px 12px;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;
+ color:var(--taupe);border-bottom:1px solid var(--line-soft);font-weight:500}
+td{padding:10px 12px;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+.b{font-weight:500}
+.social{color:var(--alerta);font-weight:500}
+.corp{color:var(--bom);font-weight:500}
+.disp{color:var(--aviso);font-weight:500}
+.nota{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);
+ padding:15px 18px;margin-bottom:12px;font-size:14px;box-shadow:var(--sh-1)}
+.nota b{display:block;margin-bottom:4px;font-weight:500}
+.alerta{border-left:3px solid var(--alerta);padding-left:15px;margin:15px 0;color:var(--brown)}
+.ok{border-left:3px solid var(--bom);padding-left:15px;margin:15px 0;color:var(--brown)}
+.pend{border-left:3px solid var(--aviso);padding-left:15px;margin:15px 0;color:var(--brown)}
+ul{margin:10px 0;padding-left:20px} li{margin-bottom:7px}
+.dec{background:var(--brown-deep);color:var(--cream);border:0;border-radius:var(--radius);padding:22px 26px;margin-top:14px}
+.dec h3{font-family:var(--serif);margin:0 0 12px;font-size:21px;font-weight:600;color:var(--gold-soft)}
+.dec li{color:rgba(247,248,249,.86)}
+.dec b{color:var(--cream)}
+.volta{display:inline-block;margin-top:8px;font-size:13.5px;color:var(--gold-soft);
+ border-bottom:1px solid rgba(176,154,110,.4);padding-bottom:1px}
+.rodape{margin-top:42px;padding-top:20px;border-top:1px solid var(--line-soft);color:var(--taupe);font-size:12.5px}
+</style></head><body>
+<header class="capa"><div class="env">
+<div class="selo">Indaiá Eventos &middot; Setor Corporativo &middot; agosto de 2026</div>
+<h1>Pacotes de fim de ano<br>— análise para <em>decisão</em></h1>
+<p class="cab">Os pacotes são lucrativos? E há risco de ocupar datas que o Social venderia melhor?
+Este documento responde as duas perguntas com o histórico da própria casa.</p>
+<a class="volta" href="./">Ver a página dos pacotes &rarr;</a>
+</div></header>
+<div class="env">
+
+<div class="resposta">
+<b>Resposta curta: não há canibalização de segunda a quinta, e essas datas estão praticamente
+vazias.</b> O risco existe e é real, mas está concentrado no <b>sábado</b> — e a proposta é
+justamente não vender pacote de sábado. Os dados abaixo sustentam isso, e mostram também que a
+janela de venda de casamento para novembro e dezembro <b>já se fechou</b>: casamento fecha com
+mediana de 376 dias de antecedência, e estamos a 100 dias do período.
+</div>
+
+<div class="tiles">
+  <div class="tile"><b>376</b><span>dias — antecedência mediana do casamento</span></div>
+  <div class="tile"><b>43</b><span>dias — antecedência do corporativo</span></div>
+  <div class="tile"><b>119 × 3</b><span>sábados de nov/dez: social × corporativo</span></div>
+  <div class="tile"><b>64 × 24</b><span>ter/qua/qui: corporativo × social</span></div>
+  <div class="tile"><b>5%</b><span>ocupação do meio de semana</span></div>
+</div>
+
+<h2>1. A janela do Social para nov/dez já passou</h2>
+<p>Casamento não é venda de curto prazo. A mediana entre assinatura e evento é de <b>376 dias</b> —
+mais de um ano. Mesmo o quartil mais apressado fecha com 213 dias. Estamos em agosto; novembro está
+a cerca de 100 dias.</p>
+<table>
+<thead><tr><th>Tipo de evento</th><th>Eventos</th><th>Antecedência mediana</th>
+<th>Faixa usual</th><th>Ticket mediano</th></tr></thead>
+<tbody><tr><td class="b">Casamento</td><td>3935</td><td class="b">376 dias</td><td>213 a 534</td><td>R$ 23.456</td></tr><tr><td class="b">15 Anos</td><td>583</td><td class="b">316 dias</td><td>191 a 492</td><td>R$ 26.468</td></tr><tr><td class="b">Formatura</td><td>108</td><td class="b">235 dias</td><td>136 a 387</td><td>R$ 15.000</td></tr><tr><td class="b">Aniversário adulto</td><td>63</td><td class="b">106 dias</td><td>52 a 213</td><td>R$ 25.130</td></tr><tr><td class="b">Corporativo</td><td>698</td><td class="b">43 dias</td><td>17 a 94</td><td>R$ 3.195</td></tr></tbody></table>
+<p class="ok">Ou seja: o casamento que ocuparia um sábado de dezembro de 2026 foi vendido em 2025.
+Segurar data agora na esperança de vender casamento para dezembro é apostar contra o próprio
+histórico da casa.</p>
+
+<h2>2. O histórico confirma: a partir de setembro, quem preenche é o corporativo</h2>
+<p>Estes são os eventos que aconteceram em novembro e dezembro de 2025, agrupados pelo mês em que
+foram fechados. Nos meses finais o Social praticamente para, e o Corporativo assume.</p>
+<table>
+<thead><tr><th>Mês do fechamento</th><th>Social fechado para nov/dez</th>
+<th>Corporativo fechado para nov/dez</th></tr></thead>
+<tbody><tr><td>set/25</td><td class="social">5</td><td class="corp">23</td></tr><tr><td>out/25</td><td class="social">1</td><td class="corp">9</td></tr><tr><td>nov/25</td><td class="social">1</td><td class="corp">17</td></tr><tr><td>dez/25</td><td class="social">0</td><td class="corp">18</td></tr></tbody></table>
+<p class="ok">De setembro a dezembro de 2025, o Social fechou <b>7 eventos</b> para aquela mesma
+temporada, contra <b>67 do Corporativo</b>. A agenda de fim de ano não é disputada nesta altura
+do ano — ela é preenchida pelo corporativo ou fica vazia.</p>
+
+<h2>3. Onde o risco existe de verdade: o sábado</h2>
+<p>Aqui está a única concorrência real. Dados de novembro e dezembro de 2024 e 2025 somados:</p>
+<table>
+<thead><tr><th>Dia</th><th>Social</th><th>Corp.</th><th>Ticket social</th><th>Ticket corp.</th>
+<th>De quem é o dia</th><th>Recomendação</th></tr></thead>
+<tbody><tr><td class="b">Sábado</td><td>119</td><td>3</td><td>R$ 30.397</td><td>R$ 29.938</td><td class="social">SOCIAL</td><td>Proteger — não vender pacote</td></tr><tr><td class="b">Sexta</td><td>71</td><td>32</td><td>R$ 23.960</td><td>R$ 22.617</td><td class="disp">DISPUTADO</td><td>Liberar só B e C, preço cheio</td></tr><tr><td class="b">Domingo</td><td>59</td><td>0</td><td>R$ 21.884</td><td>—</td><td class="social">SOCIAL</td><td>Liberar — o corporativo não procura</td></tr><tr><td class="b">Quinta</td><td>15</td><td>29</td><td>R$ 21.876</td><td>R$ 10.346</td><td class="corp">CORPORATIVO</td><td>Liberar tudo</td></tr><tr><td class="b">Quarta</td><td>4</td><td>18</td><td>R$ 19.828</td><td>R$ 12.851</td><td class="corp">CORPORATIVO</td><td>Liberar tudo</td></tr><tr><td class="b">Terça</td><td>5</td><td>17</td><td>R$ 23.773</td><td>R$ 10.250</td><td class="corp">CORPORATIVO</td><td>Liberar tudo</td></tr><tr><td class="b">Segunda</td><td>5</td><td>7</td><td>R$ 18.869</td><td>R$ 13.902</td><td class="disp">VAZIO</td><td>Liberar tudo</td></tr></tbody></table>
+<div class="alerta"><b>Sábado é do Social, com folga:</b> 119 eventos contra 3, e o maior ticket da
+semana — R$ 30.397, cerca de 30% acima da sexta. Vender pacote corporativo de sábado seria trocar
+uma venda melhor por uma pior. <b>A proposta exclui sábado.</b></div>
+<div class="ok"><b>Terça, quarta e quinta são do Corporativo:</b> 64 eventos contra 24 do Social,
+e o ticket social nesses dias cai para a faixa dos R$ 20 mil — não é o casamento grande, é evento
+pequeno. Esses dias estão hoje a <b>5% de ocupação</b>. É agenda morta.</div>
+<div class="ok"><b>Domingo é seguro:</b> 59 eventos sociais e <b>zero</b> corporativos em dois anos.
+Se o pacote vender domingo, não tira nada de ninguém.</div>
+
+<h2>4. Sobre a margem — o que sei e o que ainda falta</h2>
+<div class="pend"><b>Preciso ser transparente num ponto.</b> Tentei calcular a margem real cruzando
+com o campo VMC do CRM, mas <b>VMC é o valor mínimo de contrato, não o custo</b> — ele fica colado
+no valor de venda e produz margem aparente de 0,5%, o que não é verdade. Também localizei as
+<b>937 fichas técnicas</b> do Nico, com 2.416 linhas de insumo e 353 preços cadastrados, mas elas
+descrevem pratos e sub-receitas, e ainda não estão amarradas aos menus vendidos (Menu Superior,
+Buffet Executivo). <b>O custo por pessoa de cada menu precisa vir do Nico</b> — sem isso, qualquer
+margem que eu apresentasse seria chute.</div>
+
+<p>O que dá para afirmar com segurança é a <b>estrutura</b>: no Pacote A, alimentação e bebida
+somam R$ 99,80 do preço de venda por pessoa; no B, R$ 279,80; no C, R$ 319,80. Locação e estrutura
+são custo fixo da casa, que existe com ou sem evento. Abaixo, quanto sobra por data conforme o CMV
+de alimentação e bebida — a linha que o Nico precisa confirmar:</p>
+<table>
+<thead><tr><th>Cenário</th><th>Pessoas</th><th>Total do evento</th><th>Sobra com CMV 30%</th>
+<th>CMV 35%</th><th>CMV 40%</th></tr></thead>
+<tbody>
+<tr><td class="b">Pacote A — Encontro</td><td>100</td><td>R$ 15.900</td><td>R$ 12.906</td><td>R$ 12.407</td><td>R$ 11.908</td></tr>
+<tr><td class="b">Pacote B — Confraternização</td><td>100</td><td>R$ 39.900</td><td>R$ 31.506</td><td>R$ 30.107</td><td>R$ 28.708</td></tr>
+<tr><td class="b">Pacote C — Celebração</td><td>200</td><td>R$ 99.800</td><td>R$ 80.612</td><td>R$ 77.414</td><td>R$ 74.216</td></tr>
+</tbody></table>
+<p class="ok">Mesmo no cenário mais pessimista, o Pacote A deixa cerca de <b>R$ 11,9 mil por data
+que hoje rende zero</b>. Numa terça-feira de novembro, a alternativa real não é um casamento —
+é a casa fechada.</p>
+
+<h2>5. Em quais espaços liberar</h2>
+<p>A folga não está distribuída por igual. Dias já ocupados em novembro e dezembro de 2026, de 61
+possíveis, por casa:</p>
+<div class="nota"><b>Liberar o pacote sem restrição (agenda vazia)</b>
+Solar 915 e Matte 261 (2 dias ocupados de 61), Esp. Villa e Espaço Lago (3), Salão de Eventos
+Nova Veneza (4), Mediterrâneo 242 (7), Esp. Cristal (8). São sete casas praticamente paradas —
+qualquer evento aqui é receita nova.</div>
+<div class="nota"><b>Liberar apenas de segunda a quinta (casas disputadas)</b>
+Canto da Lagoa (28 dias ocupados), Lounge (24), Salão de Eventos Itapema (22), Mirante da Lagoa
+(22), Esp. Panorâmico (19), Esp. Joinville e Mezanino (18). São os flagships, onde o sábado tem
+dono.</div>
+
+<h2>6. O que estou pedindo para aprovar</h2>
+<div class="dec">
+<h3>Proposta</h3>
+<ul>
+<li><b>Aprovar os três pacotes</b> (A a partir de R$ 149/pessoa, B a partir de R$ 369, C a partir
+de R$ 449), com escala de preço por tamanho de grupo.</li>
+<li><b>Liberar de domingo a quinta em todas as casas</b>, e também sexta nas sete casas vazias.</li>
+<li><b>Bloquear sábado para o pacote</b> em todas as casas, e sexta nos sete flagships.
+Sábado continua sendo vendido só como orçamento sob medida, sem preço de campanha.</li>
+<li><b>Revisar a trava em 30 de setembro.</b> Se até lá o Social não tiver fechado nada novo para
+nov/dez — o que o histórico indica —, liberar também a sexta nos flagships.</li>
+<li><b>Pendência que não bloqueia a decisão:</b> o Nico confirmar o custo por pessoa dos menus,
+para fecharmos a margem real. A decisão de liberar meio de semana não depende disso, porque a
+alternativa naquelas datas é a casa vazia.</li>
+</ul>
+</div>
+</div>
+<p class="rodape">Documento interno &middot; dados apurados no CRM em 20/08/2026 &middot;
+página sem indexação — não divulgar fora da sociedade.</p>
+</body></html>
