@@ -7,66 +7,83 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#F7F8F9;--sand:#E3E6E9;--taupe:#5A636D;--brown:#3E4750;--brown-deep:#242B33;--ink:#14181D;
---gold:#9A8354;--gold-soft:#B09A6E;--gold-deep:#6E5C38;--line-soft:rgba(36,43,51,.09);
---alerta:#A33B32;--bom:#3F7A46;--serif:'Cormorant Garamond',Georgia,serif;
---sans:'Montserrat',-apple-system,'Segoe UI',sans-serif;--maxw:1060px;--radius:8px;
---sh-1:0 1px 2px rgba(36,43,51,.05),0 4px 14px rgba(36,43,51,.07)}
+--gold:#9A8354;--gold-soft:#B09A6E;--gold-deep:#6E5C38;--line:rgba(36,43,51,.14);--line-soft:rgba(36,43,51,.09);
+--alerta:#A33B32;--bom:#3F7A46;--aviso:#8A6018;--serif:'Cormorant Garamond',Georgia,serif;
+--sans:'Montserrat',-apple-system,'Segoe UI',sans-serif;--maxw:1080px;--radius:8px;
+--sh-1:0 1px 2px rgba(36,43,51,.05),0 4px 14px rgba(36,43,51,.07);--ease:cubic-bezier(.16,1,.3,1)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.62;
  padding:0 0 60px;-webkit-font-smoothing:antialiased}
 .env{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(18px,4vw,44px)}
-.capa{background:var(--brown-deep);color:var(--cream);padding:clamp(38px,6vw,64px) 0 clamp(28px,4vw,44px);
- position:relative;overflow:hidden;margin-bottom:30px}
+.capa{background:var(--brown-deep);color:var(--cream);padding:clamp(36px,6vw,60px) 0 clamp(26px,4vw,40px);
+ position:relative;overflow:hidden;margin-bottom:26px}
 .capa::after{content:'';position:absolute;inset:0;background:radial-gradient(900px 340px at 82% -10%,rgba(176,154,110,.18),transparent 62%)}
 .capa .env{position:relative;z-index:1}
 .selo{font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:var(--gold-soft);font-weight:500}
-h1{font-family:var(--serif);font-size:clamp(29px,4.6vw,46px);font-weight:600;line-height:1.06;margin:12px 0 10px;letter-spacing:-.015em}
+h1{font-family:var(--serif);font-size:clamp(28px,4.4vw,44px);font-weight:600;line-height:1.06;margin:12px 0 10px;letter-spacing:-.015em}
 h1 em{font-style:italic;color:var(--gold-soft)}
 .cab{color:rgba(247,248,249,.74);font-size:15px;margin:0;max-width:66ch}
 .volta{display:inline-block;margin-top:10px;font-size:13.5px;color:var(--gold-soft);
  border-bottom:1px solid rgba(176,154,110,.4);padding-bottom:1px}
-h2{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;letter-spacing:-.01em}
-.expl{background:#fff;border-left:3px solid var(--gold);padding:17px 20px;margin-bottom:26px;
- box-shadow:var(--sh-1);border-radius:0 var(--radius) var(--radius) 0;font-size:14.5px}
-.expl b{font-weight:500}
+h2{font-family:var(--serif);font-size:25px;font-weight:600;margin:0;letter-spacing:-.01em}
+.expl{background:#fff;border-left:3px solid var(--gold);padding:16px 19px;margin-bottom:22px;
+ box-shadow:var(--sh-1);border-radius:0 var(--radius) var(--radius) 0;font-size:14px}
+.ctrl{background:var(--brown-deep);color:var(--cream);border-radius:var(--radius);
+ padding:18px 22px;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:26px;align-items:center}
+.ctrl__lb{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);
+ font-weight:500;margin-bottom:6px}
+.stepper{display:inline-flex;align-items:center;gap:3px;background:rgba(255,255,255,.08);
+ border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px}
+.stepper button{width:36px;height:36px;border:0;background:transparent;border-radius:50%;
+ font-size:19px;color:var(--cream);line-height:1;cursor:pointer;transition:background .18s}
+.stepper button:hover{background:rgba(255,255,255,.14)}
+.stepper input{width:82px;border:0;text-align:center;font-family:var(--serif);font-size:27px;
+ font-weight:600;color:var(--cream);background:transparent;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.atalhos{display:flex;gap:6px;flex-wrap:wrap}
+.atalhos button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+ color:var(--cream);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;
+ font-family:inherit;transition:all .18s}
+.atalhos button:hover{background:var(--gold);border-color:var(--gold)}
+.ctrl__nota{font-size:12.5px;color:rgba(247,248,249,.62);max-width:30ch}
 .pac{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);
- padding:20px 22px;margin-bottom:22px;box-shadow:var(--sh-1)}
+ padding:20px 22px;margin-bottom:20px;box-shadow:var(--sh-1)}
 .pac__cab{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;
- border-left:3px solid;padding-left:14px;margin-bottom:16px}
-.pac__meta{color:var(--taupe);font-size:13.5px;margin:3px 0 0}
-.pac__pp{text-align:right}
-.pac__pp b{display:block;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1}
-.pac__pp span{font-size:12px;color:var(--taupe)}
-table{border-collapse:collapse;width:100%;font-size:13px;margin-bottom:14px}
-th{text-align:left;padding:8px 9px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;
+ border-left:3px solid;padding-left:14px;margin-bottom:14px}
+.pac__meta{color:var(--taupe);font-size:13px;margin:3px 0 0}
+.pac__preco{display:flex;align-items:baseline;gap:6px}
+.pac__preco input{width:88px;border:1px solid var(--line);border-radius:7px;padding:5px 9px;
+ font-family:var(--serif);font-size:28px;font-weight:600;text-align:right;color:var(--ink);
+ background:var(--cream);-moz-appearance:textfield}
+.pac__preco input::-webkit-outer-spin-button,.pac__preco input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.pac__preco span{font-size:12px;color:var(--taupe)}
+table{border-collapse:collapse;width:100%;font-size:12.5px;margin-bottom:12px}
+th{text-align:left;padding:7px 8px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;
  color:var(--taupe);border-bottom:1px solid var(--line-soft);font-weight:500}
-td{padding:7px 9px;border-bottom:1px solid var(--line-soft)}
+td{padding:6px 8px;border-bottom:1px solid var(--line-soft)}
 .n{text-align:right;font-variant-numeric:tabular-nums}
 .q{color:var(--taupe)}
 .vmc{color:var(--gold-deep)}
 .b{font-weight:500}
-tfoot td{border-top:1px solid var(--brown);border-bottom:none;padding-top:9px}
-.linha{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;
- padding:14px 0;border-top:1px solid var(--line-soft);margin-bottom:4px}
-.linha span{display:block;font-size:11.5px;color:var(--taupe);text-transform:uppercase;letter-spacing:.04em}
-.linha b{font-family:var(--serif);font-size:22px;font-weight:600}
-.bom{color:var(--bom)} .ruim{color:var(--alerta)}
-.alerta{border-left:3px solid var(--alerta);padding-left:14px;margin-top:12px;color:var(--brown);font-size:14px}
-.ok{border-left:3px solid var(--bom);padding-left:14px;margin-top:12px;color:var(--brown);font-size:14px}
-.res{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);
- padding:20px 22px;box-shadow:var(--sh-1);margin-bottom:20px;overflow-x:auto}
+tfoot td{border-top:1px solid var(--brown);border-bottom:none;padding-top:8px}
+.linha{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px;
+ padding:13px 0;border-top:1px solid var(--line-soft)}
+.linha span{display:block;font-size:10.5px;color:var(--taupe);text-transform:uppercase;letter-spacing:.04em}
+.linha b{font-family:var(--serif);font-size:21px;font-weight:600}
+.bom{color:var(--bom)} .ruim{color:var(--alerta)} .meio{color:var(--aviso)}
+.aval{border-left:3px solid;padding-left:13px;margin-top:11px;font-size:13.5px;color:var(--brown)}
 .nota{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);
- padding:15px 18px;margin-bottom:12px;font-size:14px;box-shadow:var(--sh-1)}
+ padding:14px 17px;margin-bottom:11px;font-size:14px;box-shadow:var(--sh-1)}
 .nota b{display:block;margin-bottom:4px;font-weight:500}
-.rodape{margin-top:40px;padding-top:18px;border-top:1px solid var(--line-soft);color:var(--taupe);font-size:12.5px}
+.rodape{margin-top:36px;padding-top:18px;border-top:1px solid var(--line-soft);color:var(--taupe);font-size:12.5px}
+@media(max-width:640px){.ctrl{gap:16px}.pac{padding:16px}}
 </style></head><body>
 
 <header class="capa"><div class="env">
 <div class="selo">Indaiá Eventos &middot; documento interno &middot; agosto de 2026</div>
 <h1>Simulação de orçamentos<br>— a margem sobre o <em>VMC</em></h1>
-<p class="cab">Três orçamentos montados a partir dos pacotes, item a item, com os valores e os
-mínimos que estão hoje no CRM. Serve para responder uma pergunta só: o preço do pacote respeita
-o piso da casa e ainda deixa espaço para o consultor negociar?</p>
+<p class="cab">Mude o número de convidados e o preço por pessoa: os três orçamentos recalculam
+item a item, com os valores e mínimos que estão hoje no CRM.</p>
 <a class="volta" href="./socios.html">Ver a análise para os sócios &rarr;</a>
 </div></header>
 
@@ -74,119 +91,212 @@ o piso da casa e ainda deixa espaço para o consultor negociar?</p>
 
 <div class="expl">
 <b>Como ler.</b> O <b>VMC</b> é o valor mínimo de contrato — o piso abaixo do qual a venda não
-deveria passar. Ele é somado item a item, a partir do <code>valor_minimo</code> de cada produto.
-A <b>margem sobre o VMC</b> é quanto o preço do pacote supera esse piso: é a folga que o consultor
-tem para negociar. A coluna <b>contra a tabela avulsa</b> compara o pacote com o que o mesmo evento
-custaria montado item a item — se ficar negativa, o pacote está mais caro que o avulso.
+deveria passar, somado item a item pelo <code>valor_minimo</code> de cada produto. A
+<b>margem sobre o VMC</b> é a folga que o consultor tem para negociar. E <b>contra a tabela</b>
+compara o pacote com o mesmo evento montado avulso: se ficar negativa, o pacote está mais caro
+que comprar solto. Todos incluem <b>assessoria e cerimonial</b> (padrão do corporativo),
+estacionamento, segurança e recepcionista.
 </div>
 
-
-<section class="pac">
-  <div class="pac__cab" style="border-left-color:#3F7A46">
-    <div>
-      <h2>A — Encontro</h2>
-      <p class="pac__meta">100 pessoas · jantar · Esp. Panorâmico · Itapema</p>
+<div class="ctrl">
+  <div>
+    <div class="ctrl__lb">Convidados</div>
+    <div class="stepper">
+      <button type="button" id="menos" aria-label="Diminuir">−</button>
+      <input type="number" id="pax" value="100" min="10" max="500" step="10">
+      <button type="button" id="mais" aria-label="Aumentar">+</button>
     </div>
-    <div class="pac__pp"><b>R$ 265</b><span>por pessoa</span></div>
   </div>
-  <table>
-    <thead><tr><th>Item</th><th>Quantidade</th><th class="n">Unitário</th>
-    <th class="n">Total</th><th class="n">VMC (piso)</th></tr></thead>
-    <tbody><tr><td>Buffet Executivo Superior</td><td class="q">100 pessoas</td><td class="n">69,90</td><td class="n">6.990,00</td><td class="n vmc">6.291,00</td></tr><tr><td>Open bar 1 (cerveja, refri, água, suco)</td><td class="q">100 pessoas</td><td class="n">75,90</td><td class="n">7.590,00</td><td class="n vmc">6.831,00</td></tr><tr><td>Cadeira de madeira</td><td class="q">100 pessoas</td><td class="n">15,00</td><td class="n">1.500,00</td><td class="n vmc">1.000,00</td></tr><tr><td>Sousplat</td><td class="q">100 pessoas</td><td class="n">10,00</td><td class="n">1.000,00</td><td class="n vmc">700,00</td></tr><tr><td>Toalha de mesa</td><td class="q">13 mesas</td><td class="n">35,00</td><td class="n">455,00</td><td class="n vmc">455,00</td></tr><tr><td>Assessoria e cerimonial — Essencial</td><td class="q">1 un</td><td class="n">7.000,00</td><td class="n">7.000,00</td><td class="n vmc">3.999,80</td></tr><tr><td>Estacionamento</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">500,00</td></tr><tr><td>Segurança</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">500,00</td></tr><tr><td>Recepcionista</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">300,00</td></tr><tr><td>Locação — Esp. Panorâmico · Itapema</td><td class="q">1 evento</td><td class="n">4.000,00</td><td class="n">4.000,00</td><td class="n vmc">4.000,00</td></tr></tbody>
-    <tfoot><tr><td colspan="3" class="b">Somatório</td>
-      <td class="n b">30.035,00</td><td class="n b vmc">24.576,80</td></tr></tfoot>
-  </table>
-  <div class="linha">
-    <div><span>Preço do pacote</span><b>R$ 26.500</b></div>
-    <div><span>VMC do orçamento</span><b class="vmc">R$ 24.577</b></div>
-    <div><span>Folga até o piso</span><b>R$ 1.923</b></div>
-    <div><span>Margem sobre o VMC</span><b class="bom">7.8%</b></div>
-    <div><span>Contra a tabela avulsa</span><b class="bom">+11.8%</b></div>
-  </div>
-  <div class="ok"><b>Equilibrado.</b> 7.8% acima do VMC e 11.8% abaixo da tabela — há folga para negociar sem furar o piso.</div>
-</section>
-<section class="pac">
-  <div class="pac__cab" style="border-left-color:#1f5fa9">
-    <div>
-      <h2>B — Confraternização</h2>
-      <p class="pac__meta">100 pessoas · jantar · Lounge · Itapema</p>
+  <div>
+    <div class="ctrl__lb">Atalhos</div>
+    <div class="atalhos">
+      <button data-p="30">30</button><button data-p="50">50</button><button data-p="60">60</button>
+      <button data-p="80">80</button><button data-p="100">100</button><button data-p="150">150</button>
+      <button data-p="200">200</button><button data-p="300">300</button>
     </div>
-    <div class="pac__pp"><b>R$ 399</b><span>por pessoa</span></div>
   </div>
-  <table>
-    <thead><tr><th>Item</th><th>Quantidade</th><th class="n">Unitário</th>
-    <th class="n">Total</th><th class="n">VMC (piso)</th></tr></thead>
-    <tbody><tr><td>Menu Superior II 2026</td><td class="q">100 pessoas</td><td class="n">189,90</td><td class="n">18.990,00</td><td class="n vmc">18.990,00</td></tr><tr><td>Open bar 2 (+ caipirinha e espumante)</td><td class="q">100 pessoas</td><td class="n">89,90</td><td class="n">8.990,00</td><td class="n vmc">8.091,00</td></tr><tr><td>Cadeira de madeira</td><td class="q">100 pessoas</td><td class="n">15,00</td><td class="n">1.500,00</td><td class="n vmc">1.000,00</td></tr><tr><td>Sousplat</td><td class="q">100 pessoas</td><td class="n">10,00</td><td class="n">1.000,00</td><td class="n vmc">700,00</td></tr><tr><td>Toalha de mesa</td><td class="q">13 mesas</td><td class="n">35,00</td><td class="n">455,00</td><td class="n vmc">455,00</td></tr><tr><td>Assessoria e cerimonial — Essencial</td><td class="q">1 un</td><td class="n">7.000,00</td><td class="n">7.000,00</td><td class="n vmc">3.999,80</td></tr><tr><td>Palco</td><td class="q">1 un</td><td class="n">2.000,00</td><td class="n">2.000,00</td><td class="n vmc">2.000,00</td></tr><tr><td>Pacote audiovisual — 5 horas</td><td class="q">1 un</td><td class="n">4.000,00</td><td class="n">4.000,00</td><td class="n vmc">3.000,00</td></tr><tr><td>Estacionamento</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">500,00</td></tr><tr><td>Segurança</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">500,00</td></tr><tr><td>Recepcionista</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">300,00</td></tr><tr><td>Taxa de bartender</td><td class="q">1 un</td><td class="n">700,00</td><td class="n">700,00</td><td class="n vmc">700,00</td></tr><tr><td>Locação — Lounge · Itapema</td><td class="q">1 evento</td><td class="n">4.000,00</td><td class="n">4.000,00</td><td class="n vmc">4.000,00</td></tr></tbody>
-    <tfoot><tr><td colspan="3" class="b">Somatório</td>
-      <td class="n b">50.135,00</td><td class="n b vmc">44.235,80</td></tr></tfoot>
-  </table>
-  <div class="linha">
-    <div><span>Preço do pacote</span><b>R$ 39.900</b></div>
-    <div><span>VMC do orçamento</span><b class="vmc">R$ 44.236</b></div>
-    <div><span>Folga até o piso</span><b>R$ -4.336</b></div>
-    <div><span>Margem sobre o VMC</span><b class="ruim">-9.8%</b></div>
-    <div><span>Contra a tabela avulsa</span><b class="bom">+20.4%</b></div>
-  </div>
-  <div class="alerta"><b>Margem de apenas -9.8% sobre o VMC.</b> Sobram R$ -4.336 até o piso — o consultor não tem espaço para negociar nem 5%. Causa: o Menu Superior II 2026 tem desconto máximo zero, então entra no VMC pelo valor cheio.</div>
-</section>
-<section class="pac">
-  <div class="pac__cab" style="border-left-color:#7a3fa9">
-    <div>
-      <h2>C — Celebração</h2>
-      <p class="pac__meta">200 pessoas · jantar · Salão de Eventos · Itapema</p>
-    </div>
-    <div class="pac__pp"><b>R$ 499</b><span>por pessoa</span></div>
-  </div>
-  <table>
-    <thead><tr><th>Item</th><th>Quantidade</th><th class="n">Unitário</th>
-    <th class="n">Total</th><th class="n">VMC (piso)</th></tr></thead>
-    <tbody><tr><td>Menu Premium 2026</td><td class="q">200 pessoas</td><td class="n">199,90</td><td class="n">39.980,00</td><td class="n vmc">39.980,00</td></tr><tr><td>Open bar 3 (+ destilados nacionais)</td><td class="q">200 pessoas</td><td class="n">119,90</td><td class="n">23.980,00</td><td class="n vmc">21.582,00</td></tr><tr><td>Cadeira de madeira</td><td class="q">200 pessoas</td><td class="n">15,00</td><td class="n">3.000,00</td><td class="n vmc">2.000,00</td></tr><tr><td>Sousplat</td><td class="q">200 pessoas</td><td class="n">10,00</td><td class="n">2.000,00</td><td class="n vmc">1.400,00</td></tr><tr><td>Toalha de mesa</td><td class="q">25 mesas</td><td class="n">35,00</td><td class="n">875,00</td><td class="n vmc">875,00</td></tr><tr><td>Mesa bistrô com 2 banquetas</td><td class="q">10 un</td><td class="n">350,00</td><td class="n">3.500,00</td><td class="n vmc">1.750,00</td></tr><tr><td>Assessoria e cerimonial — Essencial</td><td class="q">1 un</td><td class="n">7.000,00</td><td class="n">7.000,00</td><td class="n vmc">3.999,80</td></tr><tr><td>Palco</td><td class="q">1 un</td><td class="n">2.000,00</td><td class="n">2.000,00</td><td class="n vmc">2.000,00</td></tr><tr><td>Pacote audiovisual — LED</td><td class="q">1 un</td><td class="n">10.000,00</td><td class="n">10.000,00</td><td class="n vmc">6.000,00</td></tr><tr><td>DJ Essencial</td><td class="q">1 un</td><td class="n">13.000,00</td><td class="n">13.000,00</td><td class="n vmc">8.999,90</td></tr><tr><td>Estacionamento + Valet (sem cobrança por carro)</td><td class="q">1 un</td><td class="n">2.000,00</td><td class="n">2.000,00</td><td class="n vmc">2.000,00</td></tr><tr><td>Segurança (2 postos)</td><td class="q">1 un</td><td class="n">1.000,00</td><td class="n">1.000,00</td><td class="n vmc">1.000,00</td></tr><tr><td>Recepcionista</td><td class="q">1 un</td><td class="n">500,00</td><td class="n">500,00</td><td class="n vmc">300,00</td></tr><tr><td>Taxa de bartender</td><td class="q">1 un</td><td class="n">700,00</td><td class="n">700,00</td><td class="n vmc">700,00</td></tr><tr><td>Locação — Salão de Eventos · Itapema</td><td class="q">1 evento</td><td class="n">6.500,00</td><td class="n">6.500,00</td><td class="n vmc">6.500,00</td></tr></tbody>
-    <tfoot><tr><td colspan="3" class="b">Somatório</td>
-      <td class="n b">116.035,00</td><td class="n b vmc">99.086,70</td></tr></tfoot>
-  </table>
-  <div class="linha">
-    <div><span>Preço do pacote</span><b>R$ 99.800</b></div>
-    <div><span>VMC do orçamento</span><b class="vmc">R$ 99.087</b></div>
-    <div><span>Folga até o piso</span><b>R$ 713</b></div>
-    <div><span>Margem sobre o VMC</span><b class="ruim">0.7%</b></div>
-    <div><span>Contra a tabela avulsa</span><b class="bom">+14.0%</b></div>
-  </div>
-  <div class="alerta"><b>Margem de apenas 0.7% sobre o VMC.</b> Sobram R$ 713 até o piso — o consultor não tem espaço para negociar nem 5%. Causa: o Menu Superior II 2026 tem desconto máximo zero, então entra no VMC pelo valor cheio.</div>
-</section>
-
-<div class="res">
-<h2 style="margin-bottom:12px">Resumo e ajuste sugerido</h2>
-<table>
-<thead><tr><th>Pacote</th><th class="n">Tabela</th><th class="n">VMC</th><th class="n">Preço hoje</th>
-<th class="n">Margem VMC</th><th class="n">vs tabela</th><th class="n">Sugerido</th>
-<th class="n">Margem</th><th class="n">vs tabela</th></tr></thead>
-<tbody><tr><td class="b">A — Encontro</td><td class="n">30.035</td><td class="n vmc">24.577</td><td class="n">26.500</td><td class="n bom">7.8%</td><td class="n bom">+11.8%</td><td class="n">R$ 289</td><td class="n bom">17.6%</td><td class="n bom">+3.8%</td></tr><tr><td class="b">B — Confraternização</td><td class="n">50.135</td><td class="n vmc">44.236</td><td class="n">39.900</td><td class="n ruim">-9.8%</td><td class="n bom">+20.4%</td><td class="n">R$ 459</td><td class="n bom">15.8%</td><td class="n bom">+2.6%</td></tr><tr><td class="b">C — Celebração</td><td class="n">116.035</td><td class="n vmc">99.087</td><td class="n">99.800</td><td class="n ruim">0.7%</td><td class="n bom">+14.0%</td><td class="n">R$ 559</td><td class="n bom">12.8%</td><td class="n bom">+3.6%</td></tr></tbody></table>
+  <p class="ctrl__nota">O preço de cada pacote também é editável — digite e veja a margem mudar.</p>
 </div>
 
-<div class="nota"><b>1. Com a estrutura completa, o Pacote A sustenta R$ 289.</b>
-Tirando o welcome drink e a mesa de frios, a soma avulsa caiu para R$ 21.535 (R$ 215 por pessoa).
-Vender a R$ 265 deixa o pacote 23% mais caro que montar item a item — e é o tipo de coisa que o
-cliente descobre quando pede o orçamento detalhado. A R$ 209 ele fica 3% abaixo do avulso e ainda
-entrega 8,4% de folga sobre o piso. É o preço que a composição sustenta.</div>
+<div id="pacotes"></div>
 
-<div class="nota"><b>2. O Pacote B é o mais arriscado hoje.</b>
-Com apenas 4,4% de margem sobre o VMC, sobram R$ 1.664 até o piso num evento de R$ 39.900 — o
-consultor não consegue dar nem 5% de desconto sem furar. A causa é específica: o
-<b>Menu Superior II 2026 tem desconto máximo zero</b>, então entra no VMC pelo valor cheio.</div>
+<div class="nota"><b>A locação acompanha o tamanho do grupo.</b>
+Até 79 pessoas usa casa de R$ 3.000; de 80 a 149, R$ 4.000; de 150 a 249, R$ 5.000; acima disso,
+R$ 6.500. É o que faz o valor por pessoa cair quando o grupo cresce.</div>
 
-<div class="nota"><b>3. Os produtos com sufixo "2026" travam a negociação.</b>
-Descobri isso montando as simulações: <code>Menu Superior I 2026</code> e
-<code>Menu Superior II 2026</code> estão com desconto máximo 0 (VMC = preço cheio), enquanto os
-equivalentes sem o sufixo aceitam 10%. Se a intenção era só reajustar o preço, vale conferir se
-esse desconto zerado foi deliberado — ele é o que espreme o Pacote B.
-Trocando por <b>Buffet Premium</b> (R$ 159,90, com 10% de folga), o B a R$ 369 passa a ter
-9,7% de margem sobre o VMC e fica 2,7% abaixo da tabela.</div>
+<div class="nota"><b>A taxa de bartender não entra nestes pacotes.</b>
+Ela é cobrada quando o cliente traz o próprio bartender — é taxa de terceirização para usar o
+espaço, não serviço da casa. Como vendemos open bar próprio, a equipe de bar já está no preço
+da bebida.</div>
 
-<div class="nota"><b>4. O Pacote C está saudável do jeito que está.</b>
-9,6% acima do piso e 4,8% abaixo da tabela. Não mexeria.</div>
+<div class="nota"><b>Limpeza não existe como produto no catálogo.</b>
+Procurei por todos os nomes e não há item cadastrado. Se ela deve entrar no orçamento,
+precisa ser criada antes — hoje nenhum orçamento a cobra.</div>
+
+<div class="nota"><b>Os produtos com sufixo "2026" travam a negociação.</b>
+<code>Menu Superior I 2026</code> e <code>Menu Superior II 2026</code> estão com desconto máximo 0
+(VMC = preço cheio), enquanto os equivalentes sem o sufixo aceitam 10%. É isso que espreme o
+Pacote B. Trocar por <b>Buffet Premium</b> (R$ 159,90, com 10% de folga) resolve.</div>
 
 <p class="rodape">Valores de <code>produtos.valor</code> e <code>produtos.valor_minimo</code>
-lidos do CRM em 20/08/2026 &middot; locação considerada sem desconto &middot;
-uma mesa a cada 8 lugares &middot; documento interno, não divulgar.</p>
+lidos do CRM em 20/08/2026 &middot; locação sem desconto &middot; uma mesa a cada 8 lugares
+&middot; documento interno, não divulgar. <span id="ver"></span></p>
 </div>
+
+<script>
+const VERSAO = 'v26.08-4';
+
+/* itens por pessoa e fixos, com [nome, valor de tabela, valor mínimo] */
+const ASSESSORIA = ['Assessoria e cerimonial — Essencial', 7000, 3999.80];
+const ESTAC      = ['Estacionamento', 500, 500];
+const ESTAC_VALET= ['Estacionamento + Valet (sem cobrança por carro)', 2000, 2000];
+const SEG        = ['Segurança', 500, 500];
+const SEG2       = ['Segurança (2 postos)', 1000, 1000];
+const RECEP      = ['Recepcionista', 500, 300];
+
+const PACOTES = [
+  {
+    id:'A', nome:'A — Encontro', cor:'#3F7A46', preco:289, espaco:'casa de porte médio',
+    pp:[['Buffet Executivo Superior',69.90,62.91],
+        ['Open bar 1 (cerveja, refri, água, suco)',75.90,68.31],
+        ['Cadeira de madeira',15,10],
+        ['Sousplat',10,7]],
+    fx:[ASSESSORIA, ESTAC, SEG, RECEP], bistroCada:0
+  },
+  {
+    id:'B', nome:'B — Confraternização', cor:'#1f5fa9', preco:459, espaco:'com palco e audiovisual',
+    pp:[['Menu Superior II 2026',189.90,189.90],
+        ['Open bar 2 (+ caipirinha e espumante)',89.90,80.91],
+        ['Cadeira de madeira',15,10],
+        ['Sousplat',10,7]],
+    fx:[ASSESSORIA, ['Palco',2000,2000], ['Pacote audiovisual — 5 horas',4000,3000],
+        ESTAC, SEG, RECEP], bistroCada:0,
+    alt:{nome:'Buffet Premium', v:159.90, m:143.91, troca:'Menu Superior II 2026'}
+  },
+  {
+    id:'C', nome:'C — Celebração', cor:'#7a3fa9', preco:559, espaco:'com LED e DJ',
+    pp:[['Menu Premium 2026',199.90,199.90],
+        ['Open bar 3 (+ destilados nacionais)',119.90,107.91],
+        ['Cadeira de madeira',15,10],
+        ['Sousplat',10,7]],
+    fx:[ASSESSORIA, ['Palco',2000,2000], ['Pacote audiovisual — LED',10000,6000],
+        ['DJ Essencial',13000,8999.80], ESTAC_VALET, SEG2, RECEP], bistroCada:20
+  }
+];
+
+const locacaoPara = pax => pax < 80 ? 3000 : pax < 150 ? 4000 : pax < 250 ? 5000 : 6500;
+const brl  = v => v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const brl0 = v => v.toLocaleString('pt-BR',{maximumFractionDigits:0});
+
+function calcular(pac, pax, usarAlt){
+  const linhas = [];
+  let tab = 0, vmc = 0;
+  for (let [nome, v, m] of pac.pp){
+    if (usarAlt && pac.alt && nome === pac.alt.troca){
+      nome = pac.alt.nome; v = pac.alt.v; m = pac.alt.m;
+    }
+    linhas.push([nome, `${pax} pessoas`, v, v*pax, m*pax]);
+    tab += v*pax; vmc += m*pax;
+  }
+  const nm = Math.ceil(pax/8);
+  linhas.push(['Toalha de mesa', `${nm} mesas`, 35, 35*nm, 35*nm]);
+  tab += 35*nm; vmc += 35*nm;
+  if (pac.bistroCada){
+    const n = Math.max(1, Math.round(pax/pac.bistroCada));
+    linhas.push(['Mesa bistrô com 2 banquetas', `${n} un`, 350, 350*n, 175*n]);
+    tab += 350*n; vmc += 175*n;
+  }
+  for (const [nome, v, m] of pac.fx){
+    linhas.push([nome, '1 un', v, v, m]);
+    tab += v; vmc += m;
+  }
+  const loc = locacaoPara(pax);
+  linhas.push([`Locação — ${pac.espaco}`, '1 evento', loc, loc, loc]);
+  tab += loc; vmc += loc;
+
+  const venda = pac.preco * pax;
+  return {linhas, tab, vmc, venda,
+          margem: (venda-vmc)/vmc*100,
+          vsTab: (tab-venda)/tab*100,
+          sugerido: Math.round(tab/pax*0.97/10)*10 - 1};
+}
+
+function avaliar(m, vs){
+  if (m < 0)  return ['ruim',  `<b>Abaixo do piso.</b> A venda está ${Math.abs(m).toFixed(1)}% ABAIXO do VMC — este preço não pode ser praticado.`];
+  if (vs < 0) return ['ruim',  `<b>Mais caro que o avulso.</b> O pacote está ${Math.abs(vs).toFixed(1)}% acima de montar item a item — o cliente percebe ao pedir o detalhado.`];
+  if (m < 6)  return ['meio',  `<b>Sem espaço de negociação.</b> Só ${m.toFixed(1)}% acima do piso: o consultor não consegue dar nem 5% de desconto.`];
+  if (m < 12) return ['bom',   `<b>Aceitável.</b> ${m.toFixed(1)}% de folga sobre o piso e ${vs.toFixed(1)}% abaixo da tabela.`];
+  return ['bom', `<b>Confortável.</b> ${m.toFixed(1)}% acima do piso, com ${vs.toFixed(1)}% de vantagem contra o avulso.`];
+}
+
+function pintar(){
+  const pax = Math.max(1, parseInt(document.getElementById('pax').value||0,10));
+  document.getElementById('pacotes').innerHTML = PACOTES.map(pac=>{
+    const usarAlt = pac.altAtiva === true;
+    const r = calcular(pac, pax, usarAlt);
+    const [cls, txt] = avaliar(r.margem, r.vsTab);
+    const tr = r.linhas.map(([n,q,u,t,m])=>
+      `<tr><td>${n}</td><td class="q">${q}</td><td class="n">${brl(u)}</td>
+       <td class="n">${brl(t)}</td><td class="n vmc">${brl(m)}</td></tr>`).join('');
+    return `<section class="pac">
+      <div class="pac__cab" style="border-left-color:${pac.cor}">
+        <div>
+          <h2>${pac.nome}</h2>
+          <p class="pac__meta">${pax} pessoas · jantar · locação R$ ${brl0(locacaoPara(pax))}
+          ${pac.alt ? `· <label style="cursor:pointer"><input type="checkbox" data-alt="${pac.id}" ${usarAlt?'checked':''}> usar ${pac.alt.nome}</label>` : ''}</p>
+        </div>
+        <div class="pac__preco">
+          <span>R$</span><input type="number" data-preco="${pac.id}" value="${pac.preco}" step="10" min="1">
+          <span>por pessoa</span>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Item</th><th>Quantidade</th><th class="n">Unitário</th>
+        <th class="n">Total</th><th class="n">VMC (piso)</th></tr></thead>
+        <tbody>${tr}</tbody>
+        <tfoot><tr><td colspan="3" class="b">Somatório</td>
+          <td class="n b">${brl(r.tab)}</td><td class="n b vmc">${brl(r.vmc)}</td></tr></tfoot>
+      </table>
+      <div class="linha">
+        <div><span>Preço do pacote</span><b>R$ ${brl0(r.venda)}</b></div>
+        <div><span>VMC do orçamento</span><b class="vmc">R$ ${brl0(r.vmc)}</b></div>
+        <div><span>Folga até o piso</span><b class="${r.margem<0?'ruim':''}">R$ ${brl0(r.venda-r.vmc)}</b></div>
+        <div><span>Margem sobre o VMC</span><b class="${cls}">${r.margem.toFixed(1)}%</b></div>
+        <div><span>Contra a tabela</span><b class="${r.vsTab<0?'ruim':'bom'}">${r.vsTab>0?'+':''}${r.vsTab.toFixed(1)}%</b></div>
+        <div><span>Preço sugerido</span><b class="bom">R$ ${r.sugerido}</b></div>
+      </div>
+      <div class="aval" style="border-color:var(--${cls==='ruim'?'alerta':cls==='meio'?'aviso':'bom'})">${txt}</div>
+    </section>`;
+  }).join('');
+}
+
+document.getElementById('pacotes').addEventListener('input', e=>{
+  const id = e.target.dataset.preco;
+  if (id){
+    const p = PACOTES.find(x=>x.id===id);
+    p.preco = Math.max(1, parseInt(e.target.value||0,10));
+    const foco = e.target.selectionStart; pintar();
+    const novo = document.querySelector(`[data-preco="${id}"]`);
+    if (novo){ novo.focus(); novo.setSelectionRange(foco, foco); }
+  }
+});
+document.getElementById('pacotes').addEventListener('change', e=>{
+  const id = e.target.dataset.alt;
+  if (id){ const p = PACOTES.find(x=>x.id===id); p.altAtiva = e.target.checked; pintar(); }
+});
+document.getElementById('pax').addEventListener('input', pintar);
+document.getElementById('menos').addEventListener('click', ()=>{
+  const el = document.getElementById('pax');
+  el.value = Math.max(10, (parseInt(el.value,10)||0) - 10); pintar();
+});
+document.getElementById('mais').addEventListener('click', ()=>{
+  const el = document.getElementById('pax');
+  el.value = Math.min(500, (parseInt(el.value,10)||0) + 10); pintar();
+});
+document.querySelectorAll('.atalhos button').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('pax').value = b.dataset.p; pintar();
+}));
+document.getElementById('ver').textContent = VERSAO;
+pintar();
+</script>
 </body></html>
